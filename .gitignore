@@ -1,0 +1,38 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+dist/
+*.log
+
+.env
+.env.*
+!.env.example
+*.sql
+__pycache__/
+*.pyc
+node_modules/
+dist/
+media/
+uploads/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Database backups
+*.sql
+*.dump
+
+# Local project backups
+phase1_backup_*/
+phase2_backup_*/
+
+# Internal audit files
+massmedia_backend_audit.txt
+massmedia_integration_context.txt
