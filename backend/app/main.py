@@ -28,7 +28,7 @@ async def lifespan(app: FastAPI):
 app = FastAPI(title="MassMedia Manager API", version="1.0.0", lifespan=lifespan)
 app.add_middleware(
     SessionMiddleware,
-    secret_key=settings.session_secret,Get-Content .\backend\app\schemas.py | Select-Object -First 65
+    secret_key=settings.session_secret,
     session_cookie="mm_session",
     max_age=60 * 60 * 12,
     same_site="lax",
